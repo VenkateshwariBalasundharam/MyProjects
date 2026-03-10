@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\AngularApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\app\\student\\student.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\app\\student\\student.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\app\\student\\student.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\app\\student\\student.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\app\\student\\student.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\app\\student\\student.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\app\\app.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\app\\app.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\app\\app.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\app\\app.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\app\\app.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\app\\app.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\app\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\app\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\app\\app.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\app\\app.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\angularapp1.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\angularapp1.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|d:\\c#\\angularapp1\\angularapp1.client\\src\\app\\app-routing.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{E64771B6-940E-E937-AE23-81256BE008A8}|angularapp1.client\\angularapp1.client.esproj|solutionrelative:angularapp1.client\\src\\app\\app-routing.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "student.component.css",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\student\\student.component.css",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\app\\student\\student.component.css",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\student\\student.component.css",
+              "RelativeToolTip": "angularapp1.client\\src\\app\\student\\student.component.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-03T07:54:30.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "student.component.html",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\student\\student.component.html",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\app\\student\\student.component.html",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\student\\student.component.html",
+              "RelativeToolTip": "angularapp1.client\\src\\app\\student\\student.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-03T06:34:16.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "student.component.ts",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\student\\student.component.ts",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\app\\student\\student.component.ts",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\student\\student.component.ts",
+              "RelativeToolTip": "angularapp1.client\\src\\app\\student\\student.component.ts",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-03T07:39:38.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "app.component.css",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.component.css",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\app\\app.component.css",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.component.css",
+              "RelativeToolTip": "angularapp1.client\\src\\app\\app.component.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-03T07:53:26.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "app.component.html",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.component.html",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\app\\app.component.html",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.component.html",
+              "RelativeToolTip": "angularapp1.client\\src\\app\\app.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-03T05:51:27.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "app.component.ts",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.component.ts",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\app\\app.component.ts",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.component.ts",
+              "RelativeToolTip": "angularapp1.client\\src\\app\\app.component.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-03T07:50:15.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "app.ts",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.ts",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\app\\app.ts",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.ts",
+              "RelativeToolTip": "angularapp1.client\\src\\app\\app.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-03T07:41:21.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "app.module.ts",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.module.ts",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\app\\app.module.ts",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app.module.ts",
+              "RelativeToolTip": "angularapp1.client\\src\\app\\app.module.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-03T07:17:03.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\index.html",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\index.html",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\index.html",
+              "RelativeToolTip": "angularapp1.client\\src\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-03T07:30:30.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "styles.css",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\styles.css",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\styles.css",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\styles.css",
+              "RelativeToolTip": "angularapp1.client\\src\\styles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-03T07:27:46.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "angularapp1.client.esproj",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\angularapp1.client.esproj",
+              "RelativeDocumentMoniker": "angularapp1.client\\angularapp1.client.esproj",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\angularapp1.client.esproj",
+              "RelativeToolTip": "angularapp1.client\\angularapp1.client.esproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-03T07:09:06.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "app-routing.module.ts",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app-routing.module.ts",
+              "RelativeDocumentMoniker": "angularapp1.client\\src\\app\\app-routing.module.ts",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\src\\app\\app-routing.module.ts",
+              "RelativeToolTip": "angularapp1.client\\src\\app\\app-routing.module.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-03T06:28:33.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "tsconfig.json",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\tsconfig.json",
+              "RelativeDocumentMoniker": "angularapp1.client\\tsconfig.json",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\tsconfig.json",
+              "RelativeToolTip": "angularapp1.client\\tsconfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-03T05:59:16.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "package.json",
+              "DocumentMoniker": "D:\\c#\\AngularApp1\\angularapp1.client\\package.json",
+              "RelativeDocumentMoniker": "angularapp1.client\\package.json",
+              "ToolTip": "D:\\c#\\AngularApp1\\angularapp1.client\\package.json",
+              "RelativeToolTip": "angularapp1.client\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-03T05:59:10.183Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

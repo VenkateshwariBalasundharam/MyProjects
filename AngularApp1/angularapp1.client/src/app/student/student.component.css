@@ -1,0 +1,16 @@
+.card {
+  padding: 10px;
+  border: 1px solid #ccc;
+  width: 300px;
+}
+
+input {
+  margin: 5px 0;
+  width: 100%;
+  padding: 5px;
+}
+
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+}

@@ -1,0 +1,45 @@
+<h1 style="color:red">APP WORKING</h1>
+ 
+<div class="wrap">
+<h2>Student2 CRUD</h2>
+ 
+  <div class="card">
+<label>S_No</label>
+<input type="number" [(ngModel)]="form.s_No" />
+ 
+    <label>Student_id</label>
+<input type="text" [(ngModel)]="form.student_id" />
+ 
+    <label>Student_Name</label>
+<input type="text" [(ngModel)]="form.student_Name" />
+ 
+    <div class="btns">
+<button (click)="insert()">Insert</button>
+<button (click)="update()">Update</button>
+<button (click)="clear()">Clear</button>
+</div>
+</div>
+ 
+  <table>
+<thead>
+<tr>
+<th>S_No</th>
+<th>Student_id</th>
+<th>Student_Name</th>
+<th>Action</th>
+</tr>
+</thead>
+ 
+    <tbody>
+<tr *ngFor="let s of students">
+<td>{{ s.s_No }}</td>
+<td>{{ s.student_id }}</td>
+<td>{{ s.student_Name }}</td>
+<td class="actions">
+<button (click)="edit(s)">Edit</button>
+<button (click)="remove(s.s_No)">Delete</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>

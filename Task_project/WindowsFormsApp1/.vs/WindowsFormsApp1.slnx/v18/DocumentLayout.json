@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\Task_project\\WindowsFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|d:\\c#\\task_project\\windowsformsapp1\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\c#\\Task_project\\WindowsFormsApp1\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\c#\\Task_project\\WindowsFormsApp1\\windowsformsapp1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\c#\\Task_project\\WindowsFormsApp1\\windowsformsapp1\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\c#\\Task_project\\WindowsFormsApp1\\windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\c#\\Task_project\\WindowsFormsApp1\\windowsformsapp1\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|d:\\c#\\task_project\\windowsformsapp1\\windowsformsapp1\\filereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\filereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\c#\\Task_project\\WindowsFormsApp1\\windowsformsapp1\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\c#\\Task_project\\WindowsFormsApp1\\windowsformsapp1\\manage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7E8C076-CB8D-43BF-A4FB-9EC0B5B86DF3}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\manage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:31:55.416Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Record.cs",
+              "DocumentMoniker": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Record.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Record.cs",
+              "ToolTip": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Record.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Record.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:13:00.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileReader.cs",
+              "DocumentMoniker": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\FileReader.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\FileReader.cs",
+              "ToolTip": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\FileReader.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\FileReader.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowBAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:11:42.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Database.cs",
+              "DocumentMoniker": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Database.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Database.cs",
+              "ToolTip": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Database.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Database.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:13:46.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:42:51.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Program.cs",
+              "ToolTip": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:42:34.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Config.cs",
+              "DocumentMoniker": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Config.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Config.cs",
+              "ToolTip": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Config.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Config.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:13:25.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.Designer.cs",
+              "ToolTip": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.Designer.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:14:49.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Manage.cs",
+              "DocumentMoniker": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Manage.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Manage.cs",
+              "ToolTip": "D:\\c#\\Task_project\\WindowsFormsApp1\\WindowsFormsApp1\\Manage.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Manage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:16:28.529Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

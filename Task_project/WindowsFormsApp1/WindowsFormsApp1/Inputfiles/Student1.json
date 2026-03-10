@@ -1,0 +1,29 @@
+{
+  "students": [
+    {
+      "s_no": 1,
+      "student_id": 101,
+      "student_name": "Tharani"
+    },
+    {
+      "s_no": 2,
+      "student_id": 102,
+      "student_name": "Tharun"
+    },
+    {
+      "s_no": 3,
+      "student_id": 103,
+      "student_name": "Anu"
+    },
+    {
+      "s_no": 4,
+      "student_id": 104,
+      "student_name": "Selvi"
+    },
+    {
+      "s_no": 5,
+      "student_id": 105,
+      "student_name": "Sara"
+    }
+  ]
+}

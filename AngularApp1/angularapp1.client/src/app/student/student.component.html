@@ -1,0 +1,28 @@
+<div class="card">
+  <h3>Add Student</h3>
+
+  <input type="number" placeholder="S_no" [(ngModel)]="model.s_no"><br>
+  <input type="number" placeholder="Student ID" [(ngModel)]="model.student_id"><br>
+  <input placeholder="Name" [(ngModel)]="model.student_name"><br>
+  <input placeholder="Contact" [(ngModel)]="model.contact_no"><br><br>
+
+  <button (click)="save()">Save</button>
+</div>
+
+<hr>
+
+<table border="1" width="100%">
+  <tr>
+    <th>S_no</th>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Contact</th>
+  </tr>
+
+  <tr *ngFor="let s of students">
+    <td>{{s.s_no}}</td>
+    <td>{{s.student_id}}</td>
+    <td>{{s.student_name}}</td>
+    <td>{{s.contact_no}}</td>
+  </tr>
+</table>

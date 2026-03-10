@@ -1,0 +1,53 @@
+<div class="card">
+  <h2>1) Upload CSV → Process → Insert to DB</h2>
+
+  <div class="row">
+    <input type="file" (change)="onFileChange($event)" />
+    <button (click)="uploadFile()">Upload</button>
+    <button (click)="processFile()">Process</button>
+    <button class="gray" (click)="loadStudents()">Refresh</button>
+  </div>
+
+  <p class="ok" *ngIf="message">{{ message }}</p>
+  <p class="bad" *ngIf="error">{{ error }}</p>
+
+  <p class="note">
+    CSV header must be: <b>S_No,Student_id,Student_Name</b>
+  </p>
+
+  <hr />
+
+  <h2>2) Manual Insert</h2>
+  <div class="row">
+    <input type="number" placeholder="S_No" [(ngModel)]="form.s_No" />
+    <input placeholder="Student_id" [(ngModel)]="form.student_id" />
+    <input placeholder="Student_Name" [(ngModel)]="form.student_Name" />
+    <button (click)="addStudent()">Add</button>
+  </div>
+
+  <hr />
+
+  <h2>3) Student2 Table</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>S_No</th>
+        <th>Student_id</th>
+        <th>Student_Name</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let s of students">
+        <td>{{ s.s_No }}</td>
+        <td>{{ s.student_id }}</td>
+        <td>{{ s.student_Name }}</td>
+        <td>
+          <button class="danger" (click)="deleteStudent(s.s_No)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

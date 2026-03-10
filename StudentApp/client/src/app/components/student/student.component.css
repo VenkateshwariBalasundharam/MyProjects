@@ -1,0 +1,94 @@
+.container{
+  width: 950px;
+  margin: 30px auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card{
+  background:peachpuff;
+  padding: 18px;
+  margin: 18px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.top-add{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.row{
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+input{
+  padding: 10px;
+  border: 1px solid #cfcfcf;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+  min-width: 220px;
+}
+
+button{
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary{ background: #0d6efd; color: #fff; }
+.secondary{ background: #7bf1fa; color: #fff; }
+.warn{ background: #cafa5c; color: #000; }
+.danger{ background: #dc3545; color: #fff; }
+
+.grid{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.grid th, .grid td{
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.grid thead{
+  background: #e9ecef;
+}
+
+.actions{
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.empty{
+  text-align: center;
+  padding: 18px;
+  color: #777;
+}
+
+@media (max-width: 980px){
+  .container{ width: 95%; }
+  input{ min-width: 160px; }
+}

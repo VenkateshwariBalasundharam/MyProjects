@@ -1,0 +1,78 @@
+<div class="container">
+
+  <div class="card">
+    <h2>Student Form</h2>
+
+    <div class="row">
+      <input type="number" [(ngModel)]="form.s_No" placeholder="S No">
+      <input [(ngModel)]="form.student_id" placeholder="Student ID">
+      <input [(ngModel)]="form.student_Name" placeholder="Student Name">
+    </div>
+
+    <div class="row">
+      <button class="primary" (click)="write()">Write</button>
+      <button class="primary" *ngIf="isEdit" (click)="update()">Update</button>
+      <button (click)="clear()">Clear</button>
+      <button class="danger" (click)="deleteAll()">Delete DB</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>File Operations</h2>
+
+    <div class="row">
+      <input #fileInput type="file" (change)="onFileSelected($event)">
+      <button class="primary" (click)="upload(fileInput)">Upload & Insert</button>
+      <button (click)="loadData()">Reload</button>
+    </div>
+
+    <div class="row">
+      <button class="warn" (click)="move()">Move</button>
+      <button (click)="copy()">Copy</button>
+      <span *ngIf="selectedFileName">Selected: <b>{{ selectedFileName }}</b></span>
+    </div>
+  </div>
+  <div class="row">
+  <input
+    type="text"
+    [(ngModel)]="searchText"
+    placeholder="Search student..."
+  />
+  </div>
+  <div class="card">
+    <h2>Students Grid</h2>
+    <div class="row" style="margin-bottom: 12px;">
+      <input [(ngModel)]="quickText"
+            placeholder="Type: S_No,StudentId,StudentName  (ex: 5,105,Kavi)"
+            style="flex:1;">
+      <button class="primary" (click)="quickAdd()">Add</button>
+    </div>
+    <table class="grid">
+      <thead>
+        <tr>
+          <th>S No</th>
+          <th>Student ID</th>
+          <th>Student Name</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let s of filteredData">
+          <td>{{ s.s_No }}</td>
+          <td>{{ s.student_id }}</td>
+          <td>{{ s.student_Name }}</td>
+          <td>
+            <button class="warn" (click)="editRow(s)">Edit</button>
+            <button class="danger" (click)="deleteRow(s.s_No)">Delete</button>
+          </td>
+        </tr>
+
+        <tr *ngIf="data.length === 0">
+          <td colspan="4" class="empty">No data</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>

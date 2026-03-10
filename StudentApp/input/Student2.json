@@ -1,0 +1,19 @@
+{
+  "Students": [
+    {
+      "S_No": 1,
+      "Student_id": 101,
+      "Student_Name": "Anu"
+    },
+    {
+      "S_No": 2,
+      "Student_id": 102,
+      "Student_Name": "Tharani"
+    },
+    {
+      "S_No": 3,
+      "Student_id": 103,
+      "Student_Name": "Venky"
+    }
+  ]
+}
